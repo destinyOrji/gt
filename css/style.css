@@ -1,0 +1,180 @@
+/* ============== Base Styles ============== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', system-ui, sans-serif;
+  line-height: 1.6;
+  color: #333;
+}
+
+nav {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: white;
+  padding: 1.2rem 5%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 15px rgba(0,0,0,0.1);
+  z-index: 1000;
+}
+
+.logo {
+  font-size: 2rem;
+  font-weight: 800;
+  color: #6366f1;
+}
+
+.nav-links {
+  display: flex;
+  gap: 2.5rem;
+  list-style: none;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+}
+
+.cta-btn {
+  padding: 12px 28px;
+  border-radius: 50px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: all 0.3s;
+}
+
+.primary { background: #6366f1; color: white; }
+.secondary { border: 2px solid #6366f1; color: #6366f1; }
+
+/* Hero */
+.hero {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #4f46e5, #7c3aed);
+  color: white;
+  display: flex;
+  align-items: center;
+  padding: 0 5%;
+  margin-top: 80px;
+}
+
+.hero-content {
+  max-width: 1100px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.hero-content h1 {
+  font-size: 4rem;
+  margin-bottom: 1.5rem;
+}
+
+.hero-content p {
+  font-size: 1.4rem;
+  max-width: 700px;
+  margin: 0 auto 2.5rem;
+}
+
+/* Sections */
+.section-title {
+  text-align: center;
+  font-size: 2.8rem;
+  margin-bottom: 3rem;
+}
+
+.services-grid,
+.portfolio-grid,
+.testimonial-grid,
+.pricing-grid {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 5%;
+}
+
+/* Grid Layouts */
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+}
+
+.portfolio-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
+}
+
+.pricing-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+}
+
+/* Card Styles */
+.service-card, .price-card, .testimonial-card {
+  background: #f8fafc;
+  padding: 2rem;
+  border-radius: 16px;
+  text-align: center;
+}
+
+.popular {
+  border: 3px solid #6366f1;
+  transform: scale(1.05);
+}
+
+/* Footer - Centered Copyright */
+footer {
+  background: #0f172a;
+  color: white;
+  padding: 3rem 5%;
+  text-align: center;
+}
+
+.footer-content {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.footer-content p {
+  font-size: 1.1rem;
+  opacity: 0.8;
+}
+
+/*
+   1. MOBILE PHONES (≤ 640px)
+   - Stack everything vertically
+   - Reduce font sizes
+   - Hide some elements
+*/
+
+@media (max-width: 640px) {
+  .nav-links {
+    display: none;                    /* Hide menu on small mobile */
+  }
+ 
+  .hero-content h1 {
+    font-size: 2.4rem;
+  }
+ 
+  .hero-content p {
+    font-size: 1.1rem;
+  }
+
+
+  .services-grid,
+  .pricing-grid {
+    grid-template-columns: 1fr;       /* 1 column on mobile */
+  }
+
+
+  .portfolio-grid {
+    grid-template-columns: repeat(2, 1fr); /* 2 columns */
+  }
+}
